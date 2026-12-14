@@ -13,7 +13,7 @@ authors = [
 description = "regular-layout for spaday"
 readme = "README.md"
 license = { text = "Apache-2.0" }
-version = "0.3.3"
+version = "0.3.4"
 requires-python = ">=3.11"
 keywords = ["spaday", "regular-layout", "dashboard layout", "resizable panels"]
 
@@ -77,7 +77,7 @@ Repository = "https://github.com/1kbgz/spaday-regular-layout"
 Homepage = "https://github.com/1kbgz/spaday-regular-layout"
 
 [tool.bumpversion]
-current_version = "0.3.3"
+current_version = "0.3.4"
 commit = true
 tag = true
 commit_args = "-s"
